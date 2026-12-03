@@ -53,6 +53,7 @@ optional-dependencies.tests = [
 ]
 urls."Issue tracker" = "https://github.com/termcolor/termcolor/issues"
 urls.Changelog = "https://github.com/termcolor/termcolor/releases"
+urls.Funding = "https://github.com/sponsors/hugovk"
 urls.Homepage = "https://github.com/termcolor/termcolor"
 urls.Source = "https://github.com/termcolor/termcolor"
 
